@@ -1,6 +1,7 @@
 # Travel Notes — NH-44
 
 ## Route & Stops
+- **Home Location:** Bengaluru, Karnataka, India
 - **Highway:** National Highway 44 (NH-44)
 - **Key Waypoints / Destinations:**
 - **Departure / Return Notes:**
